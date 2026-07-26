@@ -1,0 +1,12 @@
+# Cegah eksekusi file PHP di folder upload (keamanan)
+<FilesMatch "\.(php|phtml|php\d)$">
+  Require all denied
+</FilesMatch>
+
+# Fallback untuk Apache versi lama (mod_access, bukan mod_authz_core)
+<IfModule !mod_authz_core.c>
+  <FilesMatch "\.(php|phtml|php\d)$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+</IfModule>

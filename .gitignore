@@ -1,0 +1,14 @@
+# Kredensial asli -- JANGAN pernah di-commit
+config.local.php
+
+# File upload user (di-generate runtime, bukan source code)
+# .htaccess-nya tetap dipertahankan biar folder ini tidak bisa jalanin PHP
+uploads/*
+!uploads/.htaccess
+
+# File OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
